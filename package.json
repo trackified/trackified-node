@@ -52,7 +52,7 @@
     "prepublishOnly": "npm test"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.8",
+    "@biomejs/biome": "2.6.10",
     "@types/node": "^18.19.0",
     "typescript": "~5.9.3"
   }
